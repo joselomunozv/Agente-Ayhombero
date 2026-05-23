@@ -1,0 +1,9 @@
+{
+  "name": "ayhombero",
+  "title": "Ayhombero — Embajador Comercial de Fuerza Vallenata",
+  "version": "1.0.0",
+  "language": "es",
+  "channel": "whatsapp",
+  "entry": "agent.instructions.md",
+  "prompt_examples": "prompt.md"
+}
